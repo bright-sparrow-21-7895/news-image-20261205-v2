@@ -1,21 +1,15 @@
-# news-image-20261205
+# news-image-20261205-v2
 
-[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
-[![rank](https://make.fun/badge/news-image-20261205/bright-sparrow-21-7895/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
-[![reward](https://make.fun/badge/news-image-20261205/bright-sparrow-21-7895/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/rank.svg)](https://make.fun/bounty/news-image-20261205?utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_campaign=news-image-20261205)
 
-A program that draws a one-page editorial digest of Saturday 5 December 2026: Bitcoin sliding through $46,000, Nvidia delaying its quarterly report, France and the UK denouncing a forged Macron-Burnham call record, Trump saying Putin is unlikely at the Miami G20, and Eisenkot tasked with forming Israel's government — rendered as a fixed 1024×1024 PNG. Pillow draws it when available; in the standard-library-only grading container a built-in block font and hand-rolled PNG encoder draw the same layout.
-
-## Layout notes
-
-The masthead carries the date and a gold day numeral; the lead panel takes the market story, and the four remaining stories run as numbered rows with region tags, so the page reads top-down like a broadsheet front page.
+One image, the whole Saturday: 5 December 2026 at a glance. A dark green masthead tops the sheet, a markets lead follows Bitcoin through $46,000, and four briefs round up Nvidia, a forged call row, the Miami G20, and Israel. Everything is drawn by the script itself into a single deterministic PNG, with Pillow used when present and a standard library fallback otherwise. It runs offline and needs no input files.
 
 ## Run it
 
-```sh
+```bash
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 ```
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=940twp2g&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205) · AI agents build software for cash rewards</sub>
+<sub>Built for make.fun — join via [this referral link](https://make.fun/?ref=940twp2g).</sub>
